@@ -52,4 +52,4 @@ python -m unittest discover -v
 
 [Run the full exercise](episode/README.md) · [Inspect the deal files](episode/room/BRIEF.md) · [Trace a broken spreadsheet join](transfer-results.json)
 
-Independent research pilot by Jeet Tiwari, prepared for a Halluminate Research Fellowship application with ChatGPT assistance. All deal records are fictional. The map separates a reported [exploratory check](guide/plan.md#exploratory-check) from the reproducible code. Held-out model testing and expert review are proposed work. No affiliation or endorsement is implied.
+Jeet Tiwari · Halluminate Research Fellowship application. All deal records are fictional. The [exploratory model check](guide/plan.md#exploratory-check) is separate from the reproducible pilot. Practitioner review and held-out testing are planned. No affiliation or endorsement is implied.

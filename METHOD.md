@@ -1,6 +1,6 @@
 # When should the verdict change?
 
-This small, AI-assisted Python pilot tests a scoring method for fictional customer-concentration reviews. It contains no model calls or customer data. The prospective 120-family fellowship evaluation is separate.
+Two scripted rules got all 96 verdicts right when the evaluator supplied the decisive record. When each rule had to choose its own evidence, asking about the largest account settled 12 of 24 deal pairs. Checking which link could change the verdict settled all 24. This Python pilot uses synthetic ledgers. The proposed 120-family study is separate.
 
 ## Reproduce
 
