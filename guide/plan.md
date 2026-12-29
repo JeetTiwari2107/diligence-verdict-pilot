@@ -1,0 +1,27 @@
+# The project, from the ledger to a benchmark
+
+[Download the three-page project map](project-map.pdf) · [Open the worked example](../RESEARCH.md)
+
+## What runs today
+
+1. **Reconcile sales.** Combine the journal and ownership register by ID. Apply credits and the reporting cutoff. Verify the $10 million total.
+2. **Choose one record.** Bound the largest group's sales. Ask a question if either reply would settle the flag in opposite directions. Stop if the decision is already known. Escalate if one question cannot resolve it.
+3. **Test both replies.** Evaluate confirmation and denial on separate copies. Compare the original fixed evidence test with the requested evidence test.
+4. **Check the verdict.** Grade the bounds, choice and both replies separately. Identify the first incorrect worksheet field without guessing how an analyst reached it.
+
+The scripted largest-account rule scored 96/96 verdicts with the decisive evidence supplied. When limited to its own choices, it could settle both ledgers in only 12/24 deal pairs. [Inspect every failure](../episode/replay.json).
+
+## What I would build over six months
+
+| Month | Work | Reviewable output |
+| --- | --- | --- |
+| 1 | Agree on the buyer rule and check boundary cases with two practitioners. | Six hand-checked families, timing measurements and a rulebook. |
+| 2 | Build two key calculations, test corrupted submissions and measure replay noise. | 18 development families, working grader and failure report. |
+| 3 | Compare two models with and without an instruction to consider both possible replies. | 30 development families × 4 paths × 2 models × 2 prompts × 3 repetitions = 1,440 runs. |
+| 4 | Finalize an independent set of 90 families. Reformat 20 of those cases without changing their facts. | 120 families total. Freeze source splits, labels, exclusions, settings and the analysis. |
+| 5 | Run three models across original and reformatted files. | 8,640 core runs, including the midpoint, and 1,440 additional format runs. |
+| 6 | Reproduce tables from logs and account for missing or malformed outputs. | A replayable grader, model comparisons, failure analysis and a paper draft for review. |
+
+The measured unit is a family, with two openings and four graded decisions. The primary comparison uses only the 90 original held-out families. Alternate layouts are repeated presentations. They do not increase the independent sample size. The target is a 10 percentage-point increase in complete passes with equal budgets. [Analysis and limitations](../RESEARCH.md#what-would-change-my-mind)
+
+All application examples are excluded from the planned evaluation. Baseline model runs and expert review remain future work. The requested-record exercise can be derived from existing commitments without paying for a second round of model calls.

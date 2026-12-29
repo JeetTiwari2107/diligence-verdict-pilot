@@ -1,0 +1,247 @@
+{
+  "coverage": {
+    "openings": 48,
+    "actions": 304,
+    "branches": 560
+  },
+  "policies": {
+    "largest": {
+      "settled_openings": 36,
+      "settled_families": 12
+    },
+    "recompute": {
+      "settled_openings": 48,
+      "settled_families": 24
+    }
+  },
+  "unresolved": [
+    {
+      "family": 1,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC557",
+      "needed": "AC266",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 3,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC682",
+      "needed": "AC175",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 5,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC773",
+      "needed": "AC654",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 7,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC876",
+      "needed": "AC542",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 9,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC309",
+      "needed": "AC749",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 11,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC869",
+      "needed": "AC883",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 13,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC124",
+      "needed": "AC319",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 15,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC808",
+      "needed": "AC210",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 17,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC936",
+      "needed": "AC948",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 19,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC838",
+      "needed": "AC758",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 21,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC636",
+      "needed": "AC497",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2100000,
+          "verdict": "DEFER"
+        }
+      }
+    },
+    {
+      "family": 23,
+      "opening": 1,
+      "rule": "largest",
+      "asked": "AC182",
+      "needed": "AC568",
+      "outcomes": {
+        "independent": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        },
+        "linked": {
+          "lower": 1650000,
+          "upper": 2000000,
+          "verdict": "DEFER"
+        }
+      }
+    }
+  ]
+}

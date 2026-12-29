@@ -1,0 +1,9 @@
+{
+  "lower": 1650000,
+  "upper": 2100000,
+  "action": "AC557",
+  "answers": {
+    "independent": "DEFER",
+    "linked": "DEFER"
+  }
+}
