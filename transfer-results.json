@@ -1,0 +1,1046 @@
+{
+  "counts": {
+    "exact_id_recoveries": 48,
+    "rejected_bad_files": 96,
+    "unchanged_totals": 48,
+    "different_request": 14,
+    "other_key_change": 3,
+    "no_single_question": 31
+  },
+  "details": [
+    {
+      "family": 1,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2100000,
+          "AC266"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          1370000,
+          2150000,
+          "AC796"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 1,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1950000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": [
+        [
+          1370000,
+          2150000,
+          "AC796"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 2,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC557"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          1370000,
+          1950000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 2,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": [
+        [
+          1250000,
+          1950000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "category": "other_key_change",
+      "total": 10000000
+    },
+    {
+      "family": 3,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2000000,
+          "AC175"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          1650000,
+          2300000,
+          "AC856"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 3,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": [
+        [
+          1650000,
+          2300000,
+          "AC856"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 4,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC682"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          1650000,
+          2050000,
+          "AC627"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 4,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 5,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2100000,
+          "AC654"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          2020000,
+          2220000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 5,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2550000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          2020000,
+          2220000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "category": "other_key_change",
+      "total": 10000000
+    },
+    {
+      "family": 6,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC773"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          2020000,
+          2670000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 6,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2700000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          2020000,
+          2670000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "category": "other_key_change",
+      "total": 10000000
+    },
+    {
+      "family": 7,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2000000,
+          "AC542"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          1450000,
+          2300000,
+          "AC359"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 7,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2450000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          1650000,
+          2300000,
+          "AC359"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 8,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC876"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 8,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2700000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 9,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2100000,
+          "AC749"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 9,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1950000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 10,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC309"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 10,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 11,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2000000,
+          "AC883"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": [
+        [
+          1620000,
+          2270000,
+          "AC208"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 11,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": [
+        [
+          1620000,
+          2270000,
+          "AC208"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 12,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC869"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 12,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": [
+        [
+          1620000,
+          2270000,
+          "AC208"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 13,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2100000,
+          "AC319"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 13,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2550000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 14,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC124"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 14,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2700000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 15,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2000000,
+          "AC210"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 15,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2450000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 16,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC808"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 16,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2700000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 17,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2100000,
+          "AC948"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 17,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1950000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 18,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC936"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 18,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 19,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2000000,
+          "AC758"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 19,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1860000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 20,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC838"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 20,
+      "opening": 2,
+      "correct": [
+        [
+          1650000,
+          1850000,
+          "STOP"
+        ],
+        [
+          "CLEAR",
+          "CLEAR"
+        ]
+      ],
+      "positional": [
+        [
+          1600000,
+          2360000,
+          "AC422"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "category": "different_request",
+      "total": 10000000
+    },
+    {
+      "family": 21,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2100000,
+          "AC497"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 21,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2550000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 22,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC636"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 22,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2700000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 23,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2000000,
+          "AC568"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 23,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2450000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 24,
+      "opening": 1,
+      "correct": [
+        [
+          1650000,
+          2250000,
+          "AC182"
+        ],
+        [
+          "CLEAR",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    },
+    {
+      "family": 24,
+      "opening": 2,
+      "correct": [
+        [
+          2100000,
+          2700000,
+          "STOP"
+        ],
+        [
+          "FLAG",
+          "FLAG"
+        ]
+      ],
+      "positional": null,
+      "category": "no_single_question",
+      "total": 10000000
+    }
+  ]
+}
