@@ -25,7 +25,7 @@ The scripted largest-account rule scored 96/96 verdicts with the decisive eviden
 
 ## Exploratory check
 
-A separate exploratory summary from Dot reported that two models each chose correctly on the same 28 openings under both prompts. Each batch covered 12 pairs and four escalation controls. With no observed errors in either condition, this small comparison could not distinguish the prompts. The raw runs were unavailable for independent review. This observation motivates harder development cases and is excluded from the reproducible pilot and planned estimates.
+Dot reported that both models made all 28 opening choices correctly under each prompt. The comparison allowed calculation tools and used the same 12 pairs and four escalation controls each time. Neither prompt had room to improve on that score. The raw runs were unavailable for independent review. I will use harder cases during development and exclude these results from the benchmark estimates.
 
 ## What I would build over six months
 
