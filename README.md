@@ -2,9 +2,11 @@
 
 **A scripted analyst got all 96 verdicts right. It asked for the wrong record in 12 of 24 deals.** The evaluator supplied the decisive evidence anyway. A final score alone hid the analyst's mistake.
 
-This is a synthetic, offline pilot for evaluating customer concentration in acquisition diligence. [Read the three-page report](scoring-pilot.pdf) or inspect the [sales](sample/sales.csv) and [ownership](sample/ownership.csv) files. The pilot measures scripted behavior. No AI models or finance practitioners were evaluated.
+This is an independent research pilot by Jeet Tiwari. It uses fictional acquisition records and four scripted rules. No AI model or finance practitioner was evaluated. The report was prepared as an application sample for the Halluminate Research Fellowship. It does not imply affiliation or endorsement.
 
-## Reproduce in under a minute
+[Read the three-page report](scoring-pilot.pdf) · [Check the first deal by hand](#one-question-before-the-deal-review) · [Research question and evidence](RESEARCH.md) · [Scoring method](METHOD.md)
+
+## Reproduce the results
 
 Use Python 3.12 for the reference run. The scripts use the standard library. No keys or network access are needed.
 
@@ -28,7 +30,7 @@ A fictional buyer flags any customer group responsible for **at least 20%** of a
 | Verdict if independent | Clear | Clear |
 | Verdict if linked | Flag | Clear |
 
-The second ledger swaps the sales of AC266 and AC597. No other group can cross the threshold. The sample CSVs show opening A. **Join by account ID.** Matching row positions points to AC796, whose owner is already known. Both methods give the same total sales.
+The second ledger swaps the sales of AC266 and AC597. No other group can cross the threshold. The [sales](sample/sales.csv) and [ownership](sample/ownership.csv) files show opening A. **Join by account ID.** Matching row positions points to AC796, whose owner is already known. Both methods give the same total sales.
 
 ## Results
 
