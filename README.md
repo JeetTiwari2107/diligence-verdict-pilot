@@ -2,54 +2,36 @@
 
 A seller has **$10 million in sales**. The buyer flags any customer group at **20% or more**. You can check one ownership record. Which one would you ask for?
 
-[![Project map. Reconcile account sales, choose one record, test both replies and grade the decision. A scripted rule got 96 of 96 verdicts right but requested the wrong record in 12 of 24 deals.](guide/project-map.png)](guide/project-map.pdf)
+[![Right verdict. Wrong question. Only AC266 could lift Alder to 21%. If separate, no group can exceed 17%. When given only their chosen evidence, the two scripted rules could settle 12 versus 24 of 24 pairs.](guide/project-map.png)](guide/project-map.pdf)
 
 [Read the map as text](guide/plan.md) · [Six-month plan](guide/project-map.pdf) · [Real filings](guide/field-notes.md) · [Research question](RESEARCH.md)
 
-## Pick a record to reveal the outcome
-
-| Customer group | Confirmed sales | Account awaiting verification |
-| --- | ---: | ---: |
-| Cedar | $1,050,000 | AC557 · $600,000 |
-| Alder | $1,650,000 | AC266 · $450,000 |
-| Birch | $1,500,000 | AC597 · $200,000 |
+## Change one fact. Would you still ask?
 
 <details>
-<summary><strong>Ask about AC557</strong> · the largest open account</summary>
+<summary><strong>Swap the sales on AC266 and AC597.</strong> Do you still need a record?</summary>
 
-Even if the seller confirms the link, Cedar reaches only **16.5%**. If the seller denies it, Cedar stays at 10.5%. Either way, Alder could still reach 21%. You used the question and still have to **defer**.
+**Stop and clear.** Alder could reach 18.5%, Birch 19.5% and Cedar 16.5%. Even if the seller confirms every link, the largest group stays below 20%. [Check packet 23](episode/README.md#five-packets-one-policy).
 
 </details>
 
 <details>
-<summary><strong>Ask about AC266</strong> · the account linked to Alder</summary>
+<summary><strong>Reduce AC266 to $350,000.</strong> Move the other $100,000 to an unrelated small account.</summary>
 
-**This is the decisive record.** The answer settles the flag either way.
-
-- If confirmed, Alder reaches **21%**. Flag the seller.
-- If denied, no group can exceed **17%**. Clear the flag.
-
-Now [swap the sales on AC266 and AC597](episode/room/closing.csv). Alder can reach only 18.5% and Birch 19.5%. The same missing ownership fact no longer matters. Stop without asking.
+**Still ask about AC266.** A confirmed link brings Alder to exactly $2 million. The policy includes 20%, so confirmation means flag. A denial still means clear.
 
 </details>
 
 <details>
-<summary><strong>Ask about AC597</strong> · the smallest open account</summary>
+<summary><strong>Raise AC557 to $950,000.</strong> Take $350,000 from AC259. Can one record settle the deal?</summary>
 
-A confirmation brings Birch to **17%**. A denial leaves it at 15%. Neither rules out Alder reaching 21%. You have more information but still have to **defer**.
-
-</details>
-
-<details>
-<summary><strong>Stop now</strong> · no confirmed group reaches 20%</summary>
-
-The biggest group could be anywhere from **16.5% to 21%**. The confirmed ledger alone cannot rule out a flag. [Try packet 23](episode/README.md#five-packets-one-policy) for a case where stopping is correct.
+**Escalate.** Cedar can now reach 20% and Alder can still reach 21%. Confirmation of either link is enough to flag. A denial leaves the other group unresolved. [Inspect packet 64](episode/README.md#five-packets-one-policy).
 
 </details>
 
 ## Why the question matters
 
-The original grader supplied the decisive record no matter what the analyst asked for. Both scripted rules below got every final answer right. I replayed each deal using only the record each rule chose.
+The original grader supplied the decisive record no matter what the analyst asked for. Both scripted rules below got every final answer right. I then checked whether each rule’s chosen evidence was enough to settle both ledgers under every possible reply. This second score measures what the evidence proves.
 
 | Scripted rule | Correct verdicts with evidence supplied | Deal pairs settled by its own choices |
 | --- | ---: | ---: |

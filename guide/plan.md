@@ -1,6 +1,18 @@
 # The project, from the ledger to a benchmark
 
-[Download the three-page project map](project-map.pdf) · [Open the worked example](../RESEARCH.md)
+[Download the two-page project map](project-map.pdf) · [Open the worked example](../RESEARCH.md)
+
+## Read the map
+
+The buyer flags a group at 20% or more of $10 million in annual sales. The three bars show maximum shares on a common 0–25% scale.
+
+| Group | Confirmed | Open account | Maximum |
+| --- | ---: | --- | ---: |
+| Cedar | $1.05m | AC557 adds $600,000 | 16.5% |
+| Alder | $1.65m | AC266 adds $450,000 | 21% |
+| Birch | $1.50m | AC597 adds $200,000 | 17% |
+
+Verify AC266. If linked to Alder, flag at 21%. If separate, clear because the maximum falls to 17%. Checking the largest open account instead leaves both outcomes possible. The decision-aware rule could settle 24 of 24 pairs.
 
 ## What runs today
 
@@ -24,4 +36,4 @@ The scripted largest-account rule scored 96/96 verdicts with the decisive eviden
 
 The measured unit is a family, with two openings and four graded decisions. The primary comparison uses only the 90 original held-out families. Alternate layouts are repeated presentations. They do not increase the independent sample size. The target is a 10 percentage-point increase in complete passes with equal budgets. [Analysis and limitations](../RESEARCH.md#what-would-change-my-mind)
 
-All application examples are excluded from the planned evaluation. Baseline model runs and expert review remain future work. The requested-record exercise can be derived from existing commitments without paying for a second round of model calls.
+All application examples are excluded from the planned evaluation. Baseline model runs and expert review remain future work. In the proposed study each agent will receive only the record it requested. A STOP decision gets two isolated continuations with no new evidence. The [development checks](../RESEARCH.md#what-the-agent-actually-sees) will test how much supplying the decisive record changes the score.
