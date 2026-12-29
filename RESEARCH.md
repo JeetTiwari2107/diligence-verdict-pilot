@@ -45,7 +45,7 @@ The [scripted replay](episode/replay.json) checks information sufficiency by enu
 2. Branch from that saved state. For a request, reveal only the chosen record, confirmed in one copy and denied in the other. After STOP, run two isolated continuations without new facts. Neither sees the other.
 3. Score FLAG, CLEAR or DEFER against all ownership assignments still possible. If the evidence cannot settle the flag, DEFER is correct for that step. It cannot rescue a wrong request on the full score.
 
-On 12 development families I will also supply the preselected evidence after the same commitment. This diagnostic asks how many poor choices a fixed-evidence test would hide. I will keep it separate from the main comparison. If both prompts already solve compact cases, I will test richer records with aliases, credits and dated ownership changes before freezing the evaluation. I will report any remaining ceiling and null results.
+On 12 development families I will also supply the preselected evidence after the same commitment. This diagnostic asks how many poor choices a fixed-evidence test would hide. It uses the development allowance and sits outside the 10,080 scored runs. If both prompts already solve compact cases, I will test richer records with aliases, credits and dated ownership changes before freezing the evaluation. I will report any remaining ceiling and null results.
 
 ## What would change my mind?
 

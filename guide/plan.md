@@ -4,7 +4,7 @@
 
 ## Read the map
 
-The buyer flags a group at 20% or more of $10 million in annual sales. The three bars show maximum shares on a common 0–25% scale.
+The buyer flags a group at 20% or more of $10 million in annual sales. The largest group can account for 16.5% to 21% of sales. The amber band crosses the 20% cutoff. The table gives each group’s maximum.
 
 | Group | Confirmed | Open account | Maximum |
 | --- | ---: | --- | ---: |
@@ -22,6 +22,10 @@ Verify AC266. If linked to Alder, flag at 21%. If separate, clear because the ma
 4. **Check the verdict.** Grade the bounds, choice and both replies separately. Identify the first incorrect worksheet field without guessing how an analyst reached it.
 
 The scripted largest-account rule scored 96/96 verdicts with the decisive evidence supplied. When limited to its own choices, it could settle both ledgers in only 12/24 deal pairs. [Inspect every failure](../episode/replay.json).
+
+## Exploratory check
+
+A separate exploratory summary from Dot reported that two tool-assisted models each chose correctly on the same 28 openings under both prompts. Each batch covered 12 pairs and four escalation controls. With no observed errors in either condition, this small comparison could not distinguish the prompts. The raw runs were unavailable for independent review. This observation motivates harder development cases and is excluded from the reproducible pilot and planned estimates.
 
 ## What I would build over six months
 

@@ -2,7 +2,7 @@
 
 A seller has **$10 million in sales**. The buyer flags any customer group at **20% or more**. You can check one ownership record. Which one would you ask for?
 
-[![Right verdict. Wrong question. Only AC266 could lift Alder to 21%. If separate, no group can exceed 17%. When given only their chosen evidence, the two scripted rules could settle 12 versus 24 of 24 pairs.](guide/project-map.png)](guide/project-map.pdf)
+[![When should AI ask for more evidence? Only AC266 could lift Alder to 21%. If separate, no group can exceed 17%. When given only their chosen evidence, the two scripted rules could settle 12 versus 24 of 24 pairs.](guide/project-map.png)](guide/project-map.pdf)
 
 [Read the map as text](guide/plan.md) · [Six-month plan](guide/project-map.pdf) · [Real filings](guide/field-notes.md) · [Research question](RESEARCH.md)
 
@@ -52,4 +52,4 @@ python -m unittest discover -v
 
 [Run the full exercise](episode/README.md) · [Inspect the deal files](episode/room/BRIEF.md) · [Trace a broken spreadsheet join](transfer-results.json)
 
-Independent research pilot by Jeet Tiwari, prepared for a Halluminate Research Fellowship application with ChatGPT assistance. All deal records are fictional. Model testing and expert review are proposed work. No affiliation or endorsement is implied.
+Independent research pilot by Jeet Tiwari, prepared for a Halluminate Research Fellowship application with ChatGPT assistance. All deal records are fictional. The map separates a reported [exploratory check](guide/plan.md#exploratory-check) from the reproducible code. Held-out model testing and expert review are proposed work. No affiliation or endorsement is implied.
